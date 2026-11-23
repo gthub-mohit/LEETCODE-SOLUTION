@@ -20,3 +20,4 @@
 | 14 | [minimum-positive-sum-subarray](https://leetcode.com/problems/minimum-positive-sum-subarray/submissions/2195984790/?envType=daily-question&envId=2026-11-14) | C++ | [minimum-positive-sum-subarray.cpp](./minimum-positive-sum-subarray.cpp) |
 | 15 | [check-if-all-as-appears-before-all-bs](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/submissions/2201224060/?envType=daily-question&envId=2026-11-22) | C++ | [check-if-all-as-appears-before-all-bs.cpp](./check-if-all-as-appears-before-all-bs.cpp) |
 | 16 | [subarray-sum-equals-k](https://leetcode.com/problems/subarray-sum-equals-k/submissions/2201237762/) | C++ | [subarray-sum-equals-k.cpp](./subarray-sum-equals-k.cpp) |
+| 17 | [contains-duplicate](https://leetcode.com/problems/contains-duplicate/submissions/2201853804/) | C++ | [contains-duplicate.cpp](./contains-duplicate.cpp) |
