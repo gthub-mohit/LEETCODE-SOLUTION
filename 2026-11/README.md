@@ -22,3 +22,4 @@
 | 16 | [subarray-sum-equals-k](https://leetcode.com/problems/subarray-sum-equals-k/submissions/2201237762/) | C++ | [subarray-sum-equals-k.cpp](./subarray-sum-equals-k.cpp) |
 | 17 | [contains-duplicate](https://leetcode.com/problems/contains-duplicate/submissions/2201853804/) | C++ | [contains-duplicate.cpp](./contains-duplicate.cpp) |
 | 18 | [majority-element](https://leetcode.com/problems/majority-element/submissions/2201862587/) | C++ | [majority-element.cpp](./majority-element.cpp) |
+| 19 | [maximum-subarray-with-equal-products](https://leetcode.com/problems/maximum-subarray-with-equal-products/submissions/2202652204/?envType=daily-question&envId=2026-11-24) | C++ | [maximum-subarray-with-equal-products.cpp](./maximum-subarray-with-equal-products.cpp) |
