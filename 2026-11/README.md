@@ -24,3 +24,4 @@
 | 18 | [majority-element](https://leetcode.com/problems/majority-element/submissions/2201862587/) | C++ | [majority-element.cpp](./majority-element.cpp) |
 | 19 | [maximum-subarray-with-equal-products](https://leetcode.com/problems/maximum-subarray-with-equal-products/submissions/2202652204/?envType=daily-question&envId=2026-11-24) | C++ | [maximum-subarray-with-equal-products.cpp](./maximum-subarray-with-equal-products.cpp) |
 | 20 | [stone-removal-game](https://leetcode.com/problems/stone-removal-game/submissions/2204170813/?envType=daily-question&envId=2026-11-26) | C++ | [stone-removal-game.cpp](./stone-removal-game.cpp) |
+| 21 | [maximum-number-of-items-from-sale-i](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/submissions/2204765836/?envType=daily-question&envId=2026-11-27) | C++ | [maximum-number-of-items-from-sale-i.cpp](./maximum-number-of-items-from-sale-i.cpp) |
