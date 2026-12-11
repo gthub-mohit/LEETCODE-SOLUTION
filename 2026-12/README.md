@@ -6,3 +6,4 @@
 |---|---------|----------|----------|
 | 1 | [combination-sum](https://leetcode.com/problems/combination-sum/submissions/2213903905/) | C++ | [combination-sum.cpp](./combination-sum.cpp) |
 | 2 | [combination-sum-ii](https://leetcode.com/problems/combination-sum-ii/submissions/2213920708/) | C++ | [combination-sum-ii.cpp](./combination-sum-ii.cpp) |
+| 3 | [subsets](https://leetcode.com/problems/subsets/submissions/2214929677/) | C++ | [subsets.cpp](./subsets.cpp) |
