@@ -9,3 +9,4 @@
 | 3 | [subsets](https://leetcode.com/problems/subsets/submissions/2214929677/) | C++ | [subsets.cpp](./subsets.cpp) |
 | 4 | [subsets-ii](https://leetcode.com/problems/subsets-ii/submissions/2215346036/) | C++ | [subsets-ii.cpp](./subsets-ii.cpp) |
 | 5 | [combination-sum-iii](https://leetcode.com/problems/combination-sum-iii/) | C++ | [combination-sum-iii.cpp](./combination-sum-iii.cpp) |
+| 6 | [reverse-linked-list](https://leetcode.com/problems/reverse-linked-list/submissions/2218314809/) | C++ | [reverse-linked-list.cpp](./reverse-linked-list.cpp) |
