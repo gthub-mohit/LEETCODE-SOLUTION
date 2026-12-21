@@ -13,3 +13,4 @@
 | 7 | [add-two-numbers](https://leetcode.com/problems/add-two-numbers/submissions/2219042946/) | C++ | [add-two-numbers.cpp](./add-two-numbers.cpp) |
 | 8 | [delete-node-in-a-linked-list](https://leetcode.com/problems/delete-node-in-a-linked-list/submissions/2221202134/) | C++ | [delete-node-in-a-linked-list.cpp](./delete-node-in-a-linked-list.cpp) |
 | 9 | [middle-of-the-linked-list](https://leetcode.com/problems/middle-of-the-linked-list/submissions/2221252242/) | C++ | [middle-of-the-linked-list.cpp](./middle-of-the-linked-list.cpp) |
+| 10 | [remove-nth-node-from-end-of-list](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | C++ | [remove-nth-node-from-end-of-list.cpp](./remove-nth-node-from-end-of-list.cpp) |
