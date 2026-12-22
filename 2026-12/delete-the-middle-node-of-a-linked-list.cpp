@@ -4,7 +4,7 @@
  ║  Platform : LeetCode                                                    ║
  ║  Status   : Accepted                                                    ║
  ║  Date     : December 22, 2026                                           ║
- ║  URL      : https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/submissions/2222505418/║
+ ║  URL      : https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/submissions/2222528549/║
  ╚═══════════════════════════════════════════════════════════════════════╝
  */
 
@@ -21,23 +21,17 @@
 class Solution {
 public:
     ListNode* deleteMiddle(ListNode* head) {
-        if(head == nullptr || head->next == nullptr)
-            return nullptr;
-        int n = 0;
-        ListNode* temp = head;
-        while(temp != nullptr) {
-            n++;
-            temp = temp->next;
+        if(head == nullptr || head->next == nullptr)return nullptr;
+        ListNode * fast= head;
+        ListNode * slow = head;
+        ListNode * prev = nullptr;
+        while(fast!=nullptr && fast->next!=nullptr){
+            prev=slow;
+            slow=slow->next;
+            fast=fast->next->next;
         }
-        temp = head;
-        int k = 1;
-        while(k < n/2) {
-            temp = temp->next;
-            k++;
-        }
-        ListNode* curr = temp->next;
-        temp->next = curr->next;
-        delete curr;
+        prev->next=slow->next;
+        delete(slow);
         return head;
     }
 };
