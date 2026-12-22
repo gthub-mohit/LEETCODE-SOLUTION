@@ -17,3 +17,4 @@
 | 11 | [remove-linked-list-elements](https://leetcode.com/problems/remove-linked-list-elements/submissions/2221785090/) | C++ | [remove-linked-list-elements.cpp](./remove-linked-list-elements.cpp) |
 | 12 | [delete-the-middle-node-of-a-linked-list](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/submissions/2222505418/) | C++ | [delete-the-middle-node-of-a-linked-list.cpp](./delete-the-middle-node-of-a-linked-list.cpp) |
 | 13 | [delete-the-middle-node-of-a-linked-list](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/submissions/2222528549/) | C++ | [delete-the-middle-node-of-a-linked-list.cpp](./delete-the-middle-node-of-a-linked-list.cpp) |
+| 14 | [palindrome-linked-list](https://leetcode.com/problems/palindrome-linked-list/submissions/2222552833/) | C++ | [palindrome-linked-list.cpp](./palindrome-linked-list.cpp) |
