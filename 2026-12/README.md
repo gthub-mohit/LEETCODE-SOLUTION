@@ -15,3 +15,4 @@
 | 9 | [middle-of-the-linked-list](https://leetcode.com/problems/middle-of-the-linked-list/submissions/2221252242/) | C++ | [middle-of-the-linked-list.cpp](./middle-of-the-linked-list.cpp) |
 | 10 | [remove-nth-node-from-end-of-list](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | C++ | [remove-nth-node-from-end-of-list.cpp](./remove-nth-node-from-end-of-list.cpp) |
 | 11 | [remove-linked-list-elements](https://leetcode.com/problems/remove-linked-list-elements/submissions/2221785090/) | C++ | [remove-linked-list-elements.cpp](./remove-linked-list-elements.cpp) |
+| 12 | [delete-the-middle-node-of-a-linked-list](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/submissions/2222505418/) | C++ | [delete-the-middle-node-of-a-linked-list.cpp](./delete-the-middle-node-of-a-linked-list.cpp) |
