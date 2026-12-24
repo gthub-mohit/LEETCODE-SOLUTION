@@ -18,3 +18,4 @@
 | 12 | [delete-the-middle-node-of-a-linked-list](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/submissions/2222505418/) | C++ | [delete-the-middle-node-of-a-linked-list.cpp](./delete-the-middle-node-of-a-linked-list.cpp) |
 | 13 | [delete-the-middle-node-of-a-linked-list](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/submissions/2222528549/) | C++ | [delete-the-middle-node-of-a-linked-list.cpp](./delete-the-middle-node-of-a-linked-list.cpp) |
 | 14 | [palindrome-linked-list](https://leetcode.com/problems/palindrome-linked-list/submissions/2222552833/) | C++ | [palindrome-linked-list.cpp](./palindrome-linked-list.cpp) |
+| 15 | [intersection-of-two-linked-lists](https://leetcode.com/problems/intersection-of-two-linked-lists/submissions/2224187523/) | C++ | [intersection-of-two-linked-lists.cpp](./intersection-of-two-linked-lists.cpp) |
