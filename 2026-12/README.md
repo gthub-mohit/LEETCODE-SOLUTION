@@ -21,3 +21,4 @@
 | 15 | [intersection-of-two-linked-lists](https://leetcode.com/problems/intersection-of-two-linked-lists/submissions/2224187523/) | C++ | [intersection-of-two-linked-lists.cpp](./intersection-of-two-linked-lists.cpp) |
 | 16 | [linked-list-cycle](https://leetcode.com/problems/linked-list-cycle/) | C++ | [linked-list-cycle.cpp](./linked-list-cycle.cpp) |
 | 17 | [linked-list-cycle-ii](https://leetcode.com/problems/linked-list-cycle-ii/submissions/2225249899/) | C++ | [linked-list-cycle-ii.cpp](./linked-list-cycle-ii.cpp) |
+| 18 | [merge-two-sorted-lists](https://leetcode.com/problems/merge-two-sorted-lists/) | C++ | [merge-two-sorted-lists.cpp](./merge-two-sorted-lists.cpp) |
