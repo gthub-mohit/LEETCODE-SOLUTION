@@ -23,3 +23,4 @@
 | 17 | [linked-list-cycle-ii](https://leetcode.com/problems/linked-list-cycle-ii/submissions/2225249899/) | C++ | [linked-list-cycle-ii.cpp](./linked-list-cycle-ii.cpp) |
 | 18 | [merge-two-sorted-lists](https://leetcode.com/problems/merge-two-sorted-lists/) | C++ | [merge-two-sorted-lists.cpp](./merge-two-sorted-lists.cpp) |
 | 19 | [rotate-list](https://leetcode.com/problems/rotate-list/submissions/2226538840/) | C++ | [rotate-list.cpp](./rotate-list.cpp) |
+| 20 | [remove-duplicates-from-sorted-list](https://leetcode.com/problems/remove-duplicates-from-sorted-list/submissions/2227605167/?envType=problem-list-v2&envId=linked-list) | C++ | [remove-duplicates-from-sorted-list.cpp](./remove-duplicates-from-sorted-list.cpp) |
